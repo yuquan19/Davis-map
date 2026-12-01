@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_98f282f8aac4ff38c86cf381364cd9f0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_98f282f8aac4ff38c86cf381364cd9f0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_98f282f8aac4ff38c86cf381364cd9f0 = L.map(
+                "map_98f282f8aac4ff38c86cf381364cd9f0",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bdc298b81efa3aa2420405f216e24e5c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bdc298b81efa3aa2420405f216e24e5c.addTo(map_98f282f8aac4ff38c86cf381364cd9f0);
+        
+    
+            var marker_14a367e3381bd1d92ae2c349da15fd2a = L.marker(
+                [38.543562, -121.7410686],
+                {
+}
+            ).addTo(map_98f282f8aac4ff38c86cf381364cd9f0);
+        
+    
+        var popup_1e46f7cba85b85fd29b530ddb2a0e938 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ced3d5ff18f1d104996ec2cfd1898093 = $(`<div id="html_ced3d5ff18f1d104996ec2cfd1898093" style="width: 100.0%; height: 100.0%;">Tim's Kitchen</div>`)[0];
+                popup_1e46f7cba85b85fd29b530ddb2a0e938.setContent(html_ced3d5ff18f1d104996ec2cfd1898093);
+            
+        
+
+        marker_14a367e3381bd1d92ae2c349da15fd2a.bindPopup(popup_1e46f7cba85b85fd29b530ddb2a0e938)
+        ;
+
+        
+    
+    
+            marker_14a367e3381bd1d92ae2c349da15fd2a.bindTooltip(
+                `<div>
+                     Tim's Kitchen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_300b99240995c45fa7a7d1d2ca366c45 = L.marker(
+                [38.5432782, -121.7450739],
+                {
+}
+            ).addTo(map_98f282f8aac4ff38c86cf381364cd9f0);
+        
+    
+        var popup_8c54899ba4902bd91dc51c4883f843e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3af4af4fe32e39ed22390e5f43b338bc = $(`<div id="html_3af4af4fe32e39ed22390e5f43b338bc" style="width: 100.0%; height: 100.0%;">Hunan Bar</div>`)[0];
+                popup_8c54899ba4902bd91dc51c4883f843e0.setContent(html_3af4af4fe32e39ed22390e5f43b338bc);
+            
+        
+
+        marker_300b99240995c45fa7a7d1d2ca366c45.bindPopup(popup_8c54899ba4902bd91dc51c4883f843e0)
+        ;
+
+        
+    
+    
+            marker_300b99240995c45fa7a7d1d2ca366c45.bindTooltip(
+                `<div>
+                     Hunan Bar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_854edbc7f4e8104db928c71f1d1a4d74 = L.marker(
+                [38.5415286, -121.7350607],
+                {
+}
+            ).addTo(map_98f282f8aac4ff38c86cf381364cd9f0);
+        
+    
+        var popup_e714dcc801f23fa23150852607a0cf44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6033802d9590a950ca7918dc5305cc58 = $(`<div id="html_6033802d9590a950ca7918dc5305cc58" style="width: 100.0%; height: 100.0%;">Well Season</div>`)[0];
+                popup_e714dcc801f23fa23150852607a0cf44.setContent(html_6033802d9590a950ca7918dc5305cc58);
+            
+        
+
+        marker_854edbc7f4e8104db928c71f1d1a4d74.bindPopup(popup_e714dcc801f23fa23150852607a0cf44)
+        ;
+
+        
+    
+    
+            marker_854edbc7f4e8104db928c71f1d1a4d74.bindTooltip(
+                `<div>
+                     Well Season
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
